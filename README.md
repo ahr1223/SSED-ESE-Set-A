@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Student | Ridhima Goyal — University Roll No. 2400291520197 |
-| GitHub fork | https://github.com/Ridhima028/SSED-ESE-Set-A |
+| Student | Harsh — University Roll No. 2400291520112 |
+| GitHub fork | https://github.com/ahr1223/SSED-ESE-Set-A |
 | Images | `docker.io/rids08/bookstore-backend:1.0`, `docker.io/rids08/bookstore-frontend:1.0` |
 | Cluster used | k3d (k3s v1, Traefik Ingress, local-path StorageClass); also works on Minikube/Kind |
 
